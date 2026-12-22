@@ -1,0 +1,40 @@
+.container-3d {
+  margin-left: 550px;
+  margin-bottom: 100px;
+  perspective: 800  px; /* Quanto menor o número, mais exagerado fica o 3D */
+  display: inline-block;
+}
+header {
+    padding: 135px 100px;
+    background-color:#513424;
+    margin-top: 75px;
+    margin-left: 35px;
+    margin-right: 35px;
+}
+body {
+    background-color:  #f6e1cc;
+}
+.imagem-3d {
+
+    border-radius: 12px;
+    filter: drop-shadow( 0 15px 30px rgba(0, 0, 0, 0.4));
+    transition: transform 0.1s ease-out, box-shadow 0.4s ease;
+    transform-style: preserve-3d
+}
+/*.container-3d:hover .imagem-3d {
+    transform: rotateY(15deg) rotateX(10deg) scale(1.05);
+    filter: drop-shadow(-15px 25px 25px rgba(0, 0, 0, 0.55));
+}*/
+.header-2 {
+    height: 500px;
+    width: 1619px;
+    background-image: url(macchiato-de-caramelo-quente_1339-7990.avif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+}
+h1 {
+    font-size: 100px;
+    margin-bottom: 5002px;
+}
